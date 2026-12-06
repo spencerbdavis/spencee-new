@@ -5,7 +5,7 @@ import { SpinningCard } from "@/components/projects/spinning-card";
 import { ALL_PROJECTS } from "@/lib/projects";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Auto-Generated Business Cards",
+  title: "Auto-Generated Business Cards with QR & vCard | Spencer D'Avis",
   description:
     "A templating system that auto-generates branded business cards with dynamic QR codes and vCard downloads. Per employee, zero design work.",
   path: "/projects/business-card",

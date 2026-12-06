@@ -6,7 +6,7 @@ import { BeforeAfter } from "@/components/projects/before-after";
 import { ALL_PROJECTS } from "@/lib/projects";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Structural Verification for Generated Images",
+  title: "Checking AI-Staged Listing Photos for Drift | Spencer D'Avis",
   description:
     "A Sobel edge detector and edge-overlap scorer that flags structural drift in AI-staged listing images.",
   path: "/projects/virtual-staging",

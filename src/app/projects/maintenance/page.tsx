@@ -10,7 +10,7 @@ import { OpsSystemMap } from "@/components/projects/ops-system-map";
 import { reposFor } from "@/lib/repos";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Bonavista Maintenance Suite",
+  title: "Maintenance Suite — Web, iOS & Yardi Automation | Spencer D'Avis",
   description:
     "A field-operations platform spanning web, iOS, and Yardi automation, built from an original PHP system.",
   path: "/projects/maintenance",

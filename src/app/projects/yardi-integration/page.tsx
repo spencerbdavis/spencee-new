@@ -9,7 +9,7 @@ import { OpsSystemMap } from "@/components/projects/ops-system-map";
 import { reposFor } from "@/lib/repos";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Yardi Browser Integration",
+  title: "Yardi Integration — Chrome Extension Write-Back | Spencer D'Avis",
   description:
     "A Chrome extension that writes reconciled transactions into a legacy ERP with no suitable write API.",
   path: "/projects/yardi-integration",

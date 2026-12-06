@@ -6,7 +6,7 @@ import { ProjectLayout } from "@/components/projects/project-layout";
 import { ALL_PROJECTS } from "@/lib/projects";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | RentCafe x WordPress Plugin",
+  title: "RentCafe WordPress Plugin for 60+ Property Sites | Spencer D'Avis",
   description:
     "A custom WordPress plugin that syncs live RentCafe data to 60+ property websites, including Seattle's MFTE affordable housing filter.",
   path: "/projects/wordpress-plugin",

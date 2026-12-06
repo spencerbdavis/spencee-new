@@ -4,7 +4,7 @@ import { ProjectLayout } from "@/components/projects/project-layout";
 import { ALL_PROJECTS } from "@/lib/projects";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Tablo News",
+  title: "Tablo News — Local News Transcription Experiment | Spencer D'Avis",
   description:
     "An early three-commit experiment in local-news transcription and semantic search. Not a production application.",
   path: "/projects/tablo-news",

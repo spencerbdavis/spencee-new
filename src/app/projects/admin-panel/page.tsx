@@ -11,7 +11,7 @@ import { OpsSystemMap } from "@/components/projects/ops-system-map";
 import { reposFor } from "@/lib/repos";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Expense Reconciliation System",
+  title: "AI Receipt Reconciliation with Yardi Write-Back | Spencer D'Avis",
   description:
     "A production receipt pipeline with AI extraction, deterministic rules, human verification, and Yardi write-back.",
   path: "/projects/admin-panel",

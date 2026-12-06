@@ -6,7 +6,7 @@ import { ALL_PROJECTS } from "@/lib/projects";
 import { BenchTable, CaseSection, Decisions, Pipeline } from "@/components/projects/case";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | archive.spenc.ee",
+  title: "archive.spenc.ee — Deep-Zoom Map Cover Archive | Spencer D'Avis",
   description:
     "A public deep-zoom archive for scanned paper ephemera — mid-century Pacific Northwest map covers and illustration. Built on Next.js, Neon, Cloudflare R2, and OpenSeadragon with Claude-researched backstories.",
   path: "/projects/archive",

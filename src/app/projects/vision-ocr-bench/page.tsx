@@ -4,7 +4,7 @@ import { ProjectLayout } from "@/components/projects/project-layout";
 import { ALL_PROJECTS } from "@/lib/projects";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Vision Model Evaluation Harness",
+  title: "Vision Model OCR Benchmark: Accuracy vs Cost | Spencer D'Avis",
   description:
     "A repeatable benchmark comparing nine vision models on extraction accuracy and live inference cost.",
   path: "/projects/vision-ocr-bench",

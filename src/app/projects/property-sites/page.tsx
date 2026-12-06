@@ -6,7 +6,7 @@ import { ALL_PROJECTS } from "@/lib/projects";
 import { CaseSection, CompareTable, Prose } from "@/components/projects/case";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Next.js Leasing Microsites",
+  title: "Next.js Apartment Leasing Sites with Live Pricing | Spencer D'Avis",
   description:
     "A fleet of bespoke Next.js 16 apartment leasing sites on Vercel, each wired to a shared in-house availability API for live pricing, floor plans, and MFTE units — with Matterport tours, Apple MapKit maps, and Mux video.",
   path: "/projects/property-sites",

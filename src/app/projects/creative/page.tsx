@@ -7,7 +7,7 @@ import Link from "next/link";
 import { Reveal } from "@/components/shared/reveal";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | Design — Print, Signage, Brand & Photography",
+  title: "Design — Print, Signage, Brand & Photography | Spencer D'Avis",
   description:
     "A design portfolio: large-format signage and print, brand identity, and photography. Illustrator and Photoshop work produced for real Seattle properties, plus a Pixabay Editor's Choice photo set with 182K views used by news outlets and research institutions.",
   path: "/projects/creative",

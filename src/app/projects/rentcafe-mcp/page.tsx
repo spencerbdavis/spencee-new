@@ -4,7 +4,7 @@ import { ProjectLayout } from "@/components/projects/project-layout";
 import { ALL_PROJECTS } from "@/lib/projects";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Spencer D'Avis | RentCafe MCP Server",
+  title: "RentCafe MCP Server for Claude | Spencer D'Avis",
   description:
     "A Model Context Protocol server that gives Claude direct access to RentCafe Site Manager via a browser-authenticated headless Puppeteer session.",
   path: "/projects/rentcafe-mcp",
