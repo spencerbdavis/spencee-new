@@ -199,6 +199,49 @@ export const SERVICE_PAGES: ServicePage[] = [
       { q: "Do you replace our marketing agency?", a: "It depends. I'm strongest on the systems: sites, data, listings and automation. Many clients pair that with their existing creative or ad partner." },
     ],
   },
+  {
+    slug: "yardi-rentcafe-integration",
+    name: "Yardi & RentCafe integration",
+    serviceType: "Yardi Voyager and RentCafe integration, automation and AI",
+    title: "Yardi & RentCafe Integration Developer — Voyager Automation, Live Availability, AI Agents | Spencer D'Avis",
+    description:
+      "Independent developer for Yardi Voyager and RentCafe: live availability on your own websites, automation for the Voyager work that has no API, and AI agents over your leasing data. Built and run in production for a 60+ property portfolio.",
+    h1: "Yardi and RentCafe integrations, from someone who runs them on 60+ properties.",
+    lede:
+      "I build the connections property managers keep asking for: live RentCafe availability on their own websites, automation for the Voyager screens a team clicks through every day, and AI assistants that answer leasing questions from live data. Everything on this page runs in production for a 60+ property Seattle portfolio.",
+    forWho: [
+      "Property managers on Yardi Voyager and RentCafe without an enterprise integration budget",
+      "Accounting teams re-keying receipts, invoices or batches into Voyager",
+      "Marketing teams paying per-property plugin fees, or missing MFTE and affordable-housing filters",
+      "Operators who want ChatGPT or Claude to answer \"what's vacant, what's pending\" from live data",
+    ],
+    deliverables: [
+      { title: "Live availability on your sites", desc: "RentCafe floor plans, units and pricing on WordPress or Next.js, cached and fast, with MFTE and affordable filters and no per-property plugin fees." },
+      { title: "Voyager automation", desc: "Chrome extensions that work through the signed-in Voyager screens: batch entry, write-back and reconciliation, recovering from partial batches, with an audit trail." },
+      { title: "AI assistants over leasing data", desc: "MCP servers that give Claude or other agents typed, read-first tools over RentCafe Site Manager, running on your machines with your own logins." },
+      { title: "Reconciliation & reporting", desc: "Receipts and invoices matched to transactions with AI plus deterministic checks. Anything ambiguous goes to a person, never straight into the ledger." },
+    ],
+    process: [
+      { title: "Map the hours", desc: "Which screens, exports and re-keying eat your team's week, and which Yardi interfaces your agreement already includes." },
+      { title: "Official path first", desc: "Where Yardi offers an interface at your tier, use it. Browser automation fills only the gaps, under your own credentials." },
+      { title: "Build with a safety net", desc: "Dry runs, fail-closed matching, a log of every write, and a manual path that always still works." },
+      { title: "Hand over", desc: "Documentation, monitoring and a working session so your team can run and adjust it." },
+    ],
+    proof: ["yardi-integration", "wordpress-plugin", "rentcafe-mcp", "admin-panel"],
+    proofStats: [
+      { value: "60+", label: "properties on live RentCafe availability" },
+      { value: "$2.78M", label: "spend reconciled by AI pipeline" },
+      { value: "86.8%", label: "receipts auto-matched" },
+    ],
+    faqs: [
+      { q: "Does Yardi Voyager have an API?", a: "Partly. Yardi licenses interfaces through its interface partner program, scoped and priced by agreement, and RentCafe has a marketing API for availability and floor plans. Much of the day-to-day work in Voyager and RentCafe Site Manager still has no API at most tiers; that is where careful browser-based automation comes in." },
+      { q: "How do I show live RentCafe availability on my own website?", a: "With RentCafe's availability API and your property's API token: a small plugin or service pulls floor plans, units and pricing on a schedule, caches them and renders them on your site. I run this on 60+ property sites, including Seattle's MFTE affordable-housing filter, which commercial plugins didn't support." },
+      { q: "Can ChatGPT or Claude connect to Yardi or RentCafe?", a: "Not out of the box. An MCP (Model Context Protocol) server gives an AI assistant typed, permissioned tools over your data, so it can answer which units are vacant or which renewals are pending from live records. I built one for RentCafe Site Manager that runs locally under the user's own login." },
+      { q: "Is automating Voyager through the browser safe for our books?", a: "It is when it's built to fail closed: dry runs first, deterministic matching, a log of every write, and anything uncertain left for a person. The Voyager extension I built recovers from partial batches instead of guessing." },
+      { q: "Do you work with Entrata, AppFolio, RealPage or ResMan?", a: "My production work is on Yardi Voyager and RentCafe. The same approaches carry over to other platforms; after a short look at your setup I'll tell you plainly whether it's a fit." },
+      { q: "What does a Yardi integration project cost?", a: "A focused piece, such as live availability on your sites or one automated Voyager workflow, is a fixed-price project quoted after a short call. Larger, multi-workflow work is scoped and delivered in phases." },
+    ],
+  },
 ];
 
 export const LOCAL_SEO_SERVICE = {

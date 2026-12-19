@@ -28,6 +28,7 @@ export function Footer() {
             <Link href="/services/local-seo" className={linkClass}>Local SEO</Link>
             <Link href="/services/ai-automation" className={linkClass}>AI automation</Link>
             <Link href="/services/property-management-marketing" className={linkClass}>Property marketing</Link>
+            <Link href="/services/yardi-rentcafe-integration" className={linkClass}>Yardi &amp; RentCafe</Link>
             <Link href="/#contact" className={linkClass}>
               Contact
             </Link>

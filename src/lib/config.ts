@@ -27,6 +27,8 @@ export const SITE_CONFIG = {
   githubSourceRepo: "https://github.com/spencerbdavis/spencee",
   tabloNewsRepo: "https://github.com/spencerbdavis/tablo-news",
   pixabay: "https://pixabay.com/users/spencerbdavis1-21090082/",
+  // Published as "Spencer Davis": the bridge between that spelling and this site's.
+  appStoreDeveloper: "https://apps.apple.com/us/developer/spencer-davis/id6839948914",
   appStore:
     "https://apps.apple.com/us/app/bonavista-maintenance/id6741757267",
   chromeStore:

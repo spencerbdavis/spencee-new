@@ -8,7 +8,15 @@ import { breadcrumbJsonLd, projectJsonLd } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/config";
 import { ProjectCard } from "./project-card";
 
+/** Case studies that are proof for one service: their call to action names that service instead of the generic list. */
+const SERVICE_FOR: Record<string, { href: string; label: string; pitch: string }> = {
+  "yardi-integration": { href: "/services/yardi-rentcafe-integration", label: "Yardi & RentCafe integration", pitch: "I build Yardi Voyager and RentCafe integrations for property managers: live availability, Voyager automation and AI assistants over leasing data." },
+  "rentcafe-mcp": { href: "/services/yardi-rentcafe-integration", label: "Yardi & RentCafe integration", pitch: "I build Yardi Voyager and RentCafe integrations for property managers: live availability, Voyager automation and AI assistants over leasing data." },
+  "wordpress-plugin": { href: "/services/yardi-rentcafe-integration", label: "Yardi & RentCafe integration", pitch: "I put live RentCafe availability on property managers' own websites, with MFTE and affordable filters and no per-property plugin fees." },
+};
+
 export function ProjectLayout({ project, children }: { project: Project; children: React.ReactNode }) {
+  const service = SERVICE_FOR[project.slug];
   const related = ALL_PROJECTS.filter(
     (p) => p.slug !== project.slug && (p.group ?? "work") === (project.group ?? "work") && p.featured,
   ).slice(0, 3);
@@ -102,15 +110,17 @@ export function ProjectLayout({ project, children }: { project: Project; childre
           <div>
             <p className="text-2xl font-semibold tracking-tight md:text-3xl">Want something like this built?</p>
             <p className="mt-2 max-w-xl text-ink-muted">
-              I work with local businesses in Seattle, Renton and South King County on AI, websites and local search, and I'm open to applied-AI engineering roles.
+              {service
+                ? `${service.pitch} I'm also open to applied-AI engineering roles.`
+                : "I work with local businesses in Seattle, Renton and South King County on AI, websites and local search, and I'm open to applied-AI engineering roles."}
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
             <a href={`mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent(`Re: ${project.title}`)}`} className="btn-signal">
               Email me
             </a>
-            <Link href="/services" className="btn-outline">
-              Services
+            <Link href={service?.href ?? "/services"} className="btn-outline">
+              {service?.label ?? "Services"}
             </Link>
           </div>
         </div>

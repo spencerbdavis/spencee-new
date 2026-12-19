@@ -33,7 +33,7 @@ Key facts:
 - Location: Renton / Seattle area, Washington, USA.
 - Focus: applied AI and model evaluation, API integrations (Yardi, RentCafe, Google Business Profile), internal tools, data pipelines, Next.js and WordPress sites with local SEO, iOS (SwiftUI, HealthKit, CoreBluetooth), Android kiosks, and hardware/radio projects (weather radar, ADS-B).
 - Contact: ${SITE_CONFIG.email}
-- Profiles: ${SITE_CONFIG.linkedin} · ${SITE_CONFIG.github}
+- Profiles: ${SITE_CONFIG.linkedin} · ${SITE_CONFIG.github} · App Store developer "Spencer Davis": ${SITE_CONFIG.appStoreDeveloper}
 
 ## Main pages
 
